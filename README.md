@@ -29,8 +29,8 @@
 
 ### الملفات الجاهزة على Drive
 
-- مجلد هذا المستودع: https://drive.google.com/drive/folders/1zywzIR7BFPVIEIf8-64z-Rw4HdRYDbLJ
-- خطة العمل الكاملة (عشرة أجزاء بالإنجليزية + نموذج إكسل لاقتصاديات العمل) في مجلد `Agent-Office-Project`: https://drive.google.com/drive/folders/1P6HiU-GfUeNJVNesGuTpNoLJbdPod9l6
+- مجلد هذا المستودع: النسخ المجمعة والملفات التنفيذية متاحة لدى صاحب المشروع.
+- خطة العمل الكاملة (عشرة أجزاء بالإنجليزية + نموذج إكسل لاقتصاديات العمل) في مجلد `Agent-Office-Project`: النسخ المجمعة والملفات التنفيذية متاحة لدى صاحب المشروع.
 
 ---
 
@@ -59,5 +59,5 @@ There is nothing to run and no commands. The documents are read directly: the PD
 
 ### Files on Drive
 
-- This repository's folder: https://drive.google.com/drive/folders/1zywzIR7BFPVIEIf8-64z-Rw4HdRYDbLJ
-- The full business plan (ten parts in English plus an economics spreadsheet) is in the `Agent-Office-Project` folder: https://drive.google.com/drive/folders/1P6HiU-GfUeNJVNesGuTpNoLJbdPod9l6
+- This repository's folder: Packaged builds and binaries are available from the project owner.
+- The full business plan (ten parts in English plus an economics spreadsheet) is in the `Agent-Office-Project` folder: Packaged builds and binaries are available from the project owner.
