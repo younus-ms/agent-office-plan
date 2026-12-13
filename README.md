@@ -1,63 +1,83 @@
-# خطة عمل Agent Office / Agent Office Plan
+<div dir="rtl">
 
-![screenshot](docs/screenshot.png)
+# خطة عمل Agent Office
+
+</div>
+
+# Agent Office Plan
+
+> **مذكرة عن توجيه المهام بين موديلات الذكاء الاصطناعي وملف نبذة المشروع.**
+>
+> A paper on routing tasks across AI models, plus the project brief.
+
+<div dir="rtl">
+
+## عن المشروع
+
+مستودع مستندات: مذكرة بحثية بالعربي عن توجيه المهام بين موديلات الذكاء الاصطناعي (LLM routing) والأدوات الموثوقة وتحويل الفكرة لمنتج، وملف نبذة عن المشروع. مافيهوش كود؛ التطبيق في مستودع agent-office. موجّه لمن يقرأ خطة المشروع أو يبني عليه.
+
+</div>
+
+## About
+
+A documents repository: an Arabic research note on routing tasks across AI models (LLM routing), trusted tools and turning the idea into a product, plus the project brief. There is no code; the application is in the agent-office repository. For anyone reading the plan or building on it.
+
+<div dir="rtl">
+
+## لقطات من التطبيق
+
+</div>
+
+<table>
+<tr><td align="center"><img src="docs/screenshots/pg-1.png" width="440" alt="A page from the paper"><br><sub>صفحة من المذكرة · A page from the paper</sub></td><td align="center"><img src="docs/screenshots/pg-2.png" width="440" alt="Another page"><br><sub>صفحة أخرى · Another page</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/pg-3.png" width="440" alt="A third page"><br><sub>صفحة ثالثة · A third page</sub></td><td></td></tr>
+</table>
+
+<div dir="rtl">
+
+## المزايا
+
+- مذكرة توجيه المهام بين الموديلات
+- شرح الأدوات الموثوقة
+- خطة تحويل الفكرة لمنتج
+- نبذة المشروع في ملف مستقل
+
+</div>
+
+## Features
+
+- A note on routing tasks across models
+- An explanation of trusted tools
+- A plan for turning the idea into a product
+- A separate project brief
+
+<div dir="rtl">
+
+## التشغيل
+
+</div>
+
+```bash
+# لا يوجد تشغيل برمجي؛ افتح ملف الـPDF من المستودع
+open خطة-الـ-LLM-Routing.pdf
+```
+
+<div dir="rtl">
+
+التطبيق الفعلي في مستودع agent-office.
+
+</div>
+
+The actual application is in the agent-office repository.
+
+## Tech stack
+
+PDF and DOCX documents
 
 ---
 
-## العربية
+<div dir="rtl">
 
-### ما هو المشروع
+الملفات التنفيذية الجاهزة (APK / HTML مبني / ZIP) تُطلب من صاحب المشروع.
 
-مستودع مستندات، مافيهوش كود. فيه مذكرة بحثية بالعربي عن توجيه المهام بين موديلات الذكاء الاصطناعي (LLM routing) وملف نبذة عن المشروع. الكود نفسه في مستودع [agent-office](../agent-office).
-
-الصورة اللي فوق هي أول صفحة من المذكرة، مرسومة من ملف الـ PDF اللي في المستودع.
-
-### اللي في المستودع
-
-- `خطة الـ LLM Routing الأدوات الموثوقة وتحويل الفكرة لـ Product.pdf`: أربع صفحات بالعربي. بتشرح الطبقات الثلاث (Orchestrator/Planner، Router، Gateway)، وخيارات موثوقة زي OpenRouter و Not Diamond و Martian و RouteLLM و LiteLLM، ومعمارية مقترحة للوكيل، وأفكار تميّز للسوق العربي، ونموذج ربح، وخطة تنفيذ لستة شهور.
-- `نبذة المشروع.docx`: صفحة واحدة فيها سجل الطلب والقرارات (طلب خطة عمل من عشرة أجزاء، وتسليم الأجزاء بالإنجليزية، وتصحيح الحد الضريبي في الأجزاء 7 و8 و9).
-
-### التشغيل
-
-مافيش تشغيل ولا أوامر. المستندات تُقرأ مباشرة، وملف الـ PDF بيتفتح في أي قارئ PDF. الـ `.docx` بيتفتح في Word أو LibreOffice أو Google Docs.
-
-### اللي اتجرّب واللي ما اتجرّبش
-
-- اتأكدت إن الملفين موجودين في المستودع وسليمين، وإن الـ PDF أربع صفحات، واترسمت أول صفحة كصورة للتوثيق (12 ديسمبر 2026).
-- مافيش أي اختبار تشغيل، لأن مافيش كود.
-- الأرقام والأسعار اللي جوه المذكرة مكتوبة في 4 ديسمبر 2026. ما اتراجعتش من مصدر حي بعد كده، فراجعها قبل أي استخدام تجاري.
-
-### الملفات الجاهزة على Drive
-
-- مجلد هذا المستودع: النسخ المجمعة والملفات التنفيذية متاحة لدى صاحب المشروع.
-- خطة العمل الكاملة (عشرة أجزاء بالإنجليزية + نموذج إكسل لاقتصاديات العمل) في مجلد `Agent-Office-Project`: النسخ المجمعة والملفات التنفيذية متاحة لدى صاحب المشروع.
-
----
-
-## English
-
-### What this is
-
-A documents-only repository with no code. It holds an Arabic research note on routing work between AI models (LLM routing) and a one-page brief about the project. The code itself lives in the [agent-office](../agent-office) repository.
-
-The image above is the first page of that note, rendered from the PDF in this repository.
-
-### What is in the repository
-
-- `خطة الـ LLM Routing الأدوات الموثوقة وتحويل الفكرة لـ Product.pdf`: four Arabic pages. It covers the three layers (orchestrator/planner, router, gateway), established options such as OpenRouter, Not Diamond, Martian, RouteLLM and LiteLLM, a proposed agent architecture, differentiation ideas for the Arabic market, a revenue model, and a six-month plan.
-- `نبذة المشروع.docx`: one page recording the request and the decisions taken (a ten-part business plan, delivered in English, plus a VAT-threshold correction in parts 7, 8 and 9).
-
-### How to run
-
-There is nothing to run and no commands. The documents are read directly: the PDF opens in any PDF reader, the `.docx` opens in Word, LibreOffice or Google Docs.
-
-### What was tested and what was not
-
-- Checked that both files are present and readable, that the PDF has four pages, and rendered page one as an image for documentation (December 12, 2026).
-- No run test, because there is no code.
-- The figures and prices inside the note were written on December 4, 2026. They have not been re-checked against a live source since, so re-check them before any commercial use.
-
-### Files on Drive
-
-- This repository's folder: Packaged builds and binaries are available from the project owner.
-- The full business plan (ten parts in English plus an economics spreadsheet) is in the `Agent-Office-Project` folder: Packaged builds and binaries are available from the project owner.
+</div>
