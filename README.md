@@ -6,21 +6,21 @@
 
 # Agent Office Plan
 
-> **مذكرة عن توجيه المهام بين موديلات الذكاء الاصطناعي وملف نبذة المشروع.**
+> **مذكرة عن توجيه المهام بين موديلات الذكاء الاصطناعي .**
 >
-> A paper on routing tasks across AI models, plus the project brief.
+> A paper on routing tasks across AI models.
 
 <div dir="rtl">
 
 ## عن المشروع
 
-مستودع مستندات: مذكرة بحثية بالعربي عن توجيه المهام بين موديلات الذكاء الاصطناعي (LLM routing) والأدوات الموثوقة وتحويل الفكرة لمنتج، وملف نبذة عن المشروع. مافيهوش كود؛ التطبيق في مستودع agent-office. موجّه لمن يقرأ خطة المشروع أو يبني عليه.
+مستودع مستندات: مذكرة بحثية بالعربي عن توجيه المهام بين موديلات الذكاء الاصطناعي (LLM routing) والأدوات الموثوقة وتحويل الفكرة لمنتج. مافيهوش كود؛ التطبيق في مستودع agent-office. موجّه لمن يقرأ خطة المشروع أو يبني عليه.
 
 </div>
 
 ## About
 
-A documents repository: an Arabic research note on routing tasks across AI models (LLM routing), trusted tools and turning the idea into a product, plus the project brief. There is no code; the application is in the agent-office repository. For anyone reading the plan or building on it.
+A documents repository: an Arabic research note on routing tasks across AI models (LLM routing), trusted tools and turning the idea into a product, There is no code; the application is in the agent-office repository. For anyone reading the plan or building on it.
 
 <div dir="rtl">
 
@@ -40,7 +40,6 @@ A documents repository: an Arabic research note on routing tasks across AI model
 - مذكرة توجيه المهام بين الموديلات
 - شرح الأدوات الموثوقة
 - خطة تحويل الفكرة لمنتج
-- نبذة المشروع في ملف مستقل
 
 </div>
 
@@ -49,7 +48,6 @@ A documents repository: an Arabic research note on routing tasks across AI model
 - A note on routing tasks across models
 - An explanation of trusted tools
 - A plan for turning the idea into a product
-- A separate project brief
 
 <div dir="rtl">
 
